@@ -31,15 +31,7 @@ The server address is:
 https://podcast-mcp.zenomedia.com/mcp
 ```
 
-**Claude Code**
-
-```bash
-claude mcp add --transport http --callback-port 39152 zeno https://podcast-mcp.zenomedia.com/mcp
-```
-
-Then run `/mcp` inside Claude Code to sign in. Keep the `--callback-port` value: sign-in only accepts that port.
-
-**Other assistants:** add the address above as a remote MCP server (sometimes called a custom connector) and sign in when asked.
+Follow the [setup guide](https://github.com/zeno-media/zeno-mcp#connect) for Claude, Claude Code, ChatGPT, Cursor and other assistants. You sign in with your Zeno account, so you don't need an API key to connect.
 
 You can start in a sandbox project. It's free, needs no card, and includes one radio station and up to 3 podcasts. See [pricing](https://podcast-mcp.zenomedia.com/developers/pricing/?utm_source=github&utm_medium=readme&utm_campaign=zeno-mcp-examples).
 
