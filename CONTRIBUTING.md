@@ -4,5 +4,5 @@ This repo is the guide to the Zeno MCP example apps. Fixes to the guide and new 
 
 For changes to an app, open an issue or pull request in its own repo:
 
-- [zeno-retro-radio](https://github.com/zeno-media/zeno-retro-radio)
+- [zeno-podcast-to-radio](https://github.com/zeno-media/zeno-podcast-to-radio)
 - [zeno-retro-podcasts](https://github.com/zeno-media/zeno-retro-podcasts)

@@ -4,7 +4,7 @@ Open source apps built with the [Zeno MCP](https://podcast-mcp.zenomedia.com/). 
 
 | Example | What it does |
 | --- | --- |
-| [**Retro Radio**](https://github.com/zeno-media/zeno-retro-radio) | Turns a podcast or any RSS feed into a 24/7 radio station that shuffles its episodes |
+| [**Podcast to Radio**](https://github.com/zeno-media/zeno-podcast-to-radio) | Turns a podcast or any RSS feed into a 24/7 radio station that shuffles its episodes |
 | [**Retro Podcasts**](https://github.com/zeno-media/zeno-retro-podcasts) | Podcast hosting for multiple creators: uploads, publishing, RSS feeds and listener stats |
 
 ## Connect the Zeno MCP
@@ -44,7 +44,7 @@ Each app has its own repo. They share one database and worker, so set them up in
 You need Node.js 22, a [Supabase](https://supabase.com) project, the Supabase CLI, and a [Zeno API key](https://podcast-mcp.zenomedia.com/api-key).
 
 1. Set up [Retro Podcasts](https://github.com/zeno-media/zeno-retro-podcasts#setup). It holds the database and background worker for both apps.
-2. Set up [Retro Radio](https://github.com/zeno-media/zeno-retro-radio#run-it) with the same Supabase project and keys.
+2. Set up [Podcast to Radio](https://github.com/zeno-media/zeno-podcast-to-radio#run-it) with the same Supabase project and keys.
 
 ### MCP or API?
 
