@@ -34,10 +34,10 @@ https://podcast-mcp.zenomedia.com/mcp
 **Claude Code**
 
 ```bash
-claude mcp add --transport http zeno https://podcast-mcp.zenomedia.com/mcp
+claude mcp add --transport http --callback-port 39152 zeno https://podcast-mcp.zenomedia.com/mcp
 ```
 
-Then run `/mcp` inside Claude Code to sign in.
+Then run `/mcp` inside Claude Code to sign in. Keep the `--callback-port` value: sign-in only accepts that port.
 
 **Other assistants:** add the address above as a remote MCP server (sometimes called a custom connector) and sign in when asked.
 
