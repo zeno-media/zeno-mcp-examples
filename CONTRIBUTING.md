@@ -6,3 +6,4 @@ For changes to an app, open an issue or pull request in its own repo:
 
 - [zeno-podcast-to-radio](https://github.com/zeno-media/zeno-podcast-to-radio)
 - [zeno-retro-podcasts](https://github.com/zeno-media/zeno-retro-podcasts)
+- [zeno-team-talk](https://github.com/zeno-media/zeno-team-talk)
