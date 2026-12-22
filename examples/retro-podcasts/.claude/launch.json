@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "zeno-podcast", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3000 },
+    { "name": "zeno-radio", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "../retro-radio", "run", "dev"], "port": 3001 }
+  ]
+}
